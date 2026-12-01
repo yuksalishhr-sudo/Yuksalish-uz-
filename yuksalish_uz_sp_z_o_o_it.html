@@ -1,0 +1,1469 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUKSALISH.UZ sp. z o.o. — Строительный подряд, Кадры и IT-решения в Польше</title>
+    <meta name="description" content="YUKSALISH.UZ sp. z o.o. (Варшава, Польша) — строительный субподряд, кадровый аутсорсинг и IT-инфраструктура с защитой данных GDPR/RODO. Контакт: Yuksalishhr@gmail.com">
+
+    <!-- Шрифты Inter и Manrope -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        display: ['Manrope', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        industrial: {
+                            950: '#0B1324',
+                            900: '#111C33',
+                            800: '#1E2D4A',
+                            700: '#334669',
+                        },
+                        amberbuild: {
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            700: '#B45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Плавное масштабирование фотографий при наведении */
+        .site-photo {
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .group:hover .site-photo {
+            transform: scale(1.04);
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-800 bg-slate-50 antialiased selection:bg-amberbuild-500 selection:text-industrial-950">
+
+    <!-- ==================== ВЕРХНЯЯ B2B-ПАНЕЛЬ ==================== -->
+    <div class="bg-industrial-950 text-slate-300 text-xs border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+            <!-- Адрес и регистрационные реквизиты -->
+            <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+                <span class="inline-flex items-center text-slate-300">
+                    <svg class="w-3.5 h-3.5 text-amberbuild-500 mr-1.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                    </svg>
+                    <span>Podmiejska 20, 01-498 Warszawa, Poland</span>
+                </span>
+                <span class="hidden sm:inline text-slate-600">|</span>
+                <span class="font-mono text-slate-400">NIP: <strong class="text-slate-200 font-semibold">5223332173</strong></span>
+                <span class="hidden md:inline text-slate-600">|</span>
+                <span class="hidden md:inline font-mono text-slate-400">REGON: <strong class="text-slate-200 font-semibold">541469011</strong></span>
+                <span class="hidden lg:inline text-slate-600">|</span>
+                <span class="hidden lg:inline font-mono text-slate-400">KRS: <strong class="text-slate-200 font-semibold">0001167778</strong></span>
+            </div>
+
+            <!-- Телефон, E-mail с копированием и переключатель языка RU / PL / EN -->
+            <div class="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 ml-auto sm:ml-0">
+                <a href="tel:+48604388974" class="inline-flex items-center font-semibold text-white hover:text-amberbuild-500 transition-colors">
+                    <svg class="w-3.5 h-3.5 text-amberbuild-500 mr-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                    </svg>
+                    +48 604 388 974
+                </a>
+
+                <div class="inline-flex items-center bg-industrial-900 border border-slate-700/80 rounded-lg px-2.5 py-0.5">
+                    <a href="mailto:Yuksalishhr@gmail.com" class="text-amberbuild-500 hover:text-amberbuild-400 font-medium mr-1.5">
+                        Yuksalishhr@gmail.com
+                    </a>
+                    <button type="button" onclick="copyEmailAddress()" title="Copy e-mail" class="p-1 text-slate-400 hover:text-white transition-colors rounded cursor-pointer" aria-label="Copy e-mail address">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Переключатель языков RU / PL / EN -->
+                <div class="inline-flex rounded-lg bg-industrial-900 p-0.5 border border-slate-700" role="group" aria-label="Language switcher">
+                    <button type="button" data-lang-btn="ru" onclick="setLanguage('ru')" class="lang-btn px-2 py-0.5 text-[11px] font-bold rounded-md bg-amberbuild-500 text-industrial-950 transition-colors cursor-pointer">RU</button>
+                    <button type="button" data-lang-btn="pl" onclick="setLanguage('pl')" class="lang-btn px-2 py-0.5 text-[11px] font-bold rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer">PL</button>
+                    <button type="button" data-lang-btn="en" onclick="setLanguage('en')" class="lang-btn px-2 py-0.5 text-[11px] font-bold rounded-md text-slate-300 hover:text-white transition-colors cursor-pointer">EN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== НАВИГАЦИОННАЯ ШАПКА ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Логотип компании -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-industrial-900 flex items-center justify-center text-white font-display font-extrabold text-lg tracking-tight border-b-4 border-amberbuild-500 group-hover:bg-industrial-800 transition-colors shadow-xs">
+                        YU
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-display font-extrabold text-industrial-900 text-lg sm:text-xl tracking-tight leading-none">
+                            YUKSALISH.UZ <span class="text-amberbuild-600 font-bold">sp. z o.o.</span>
+                        </span>
+                        <span data-i18n="brand_sub" class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">
+                            Строительный подряд • Кадры • IT-системы • Польша
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Десктопное меню -->
+                <nav class="hidden xl:flex items-center space-x-6">
+                    <a href="#services" data-i18n="nav_services" class="text-sm font-semibold text-slate-700 hover:text-amberbuild-600 transition-colors">Направления</a>
+                    <a href="#crews" data-i18n="nav_crews" class="text-sm font-semibold text-slate-700 hover:text-amberbuild-600 transition-colors">Бригады</a>
+                    <a href="#projects" data-i18n="nav_projects" class="text-sm font-semibold text-slate-700 hover:text-amberbuild-600 transition-colors">Объекты</a>
+                    <a href="#career" data-i18n="nav_career" class="text-sm font-semibold text-slate-700 hover:text-amberbuild-600 transition-colors">Карьера</a>
+                    <a href="#contact" data-i18n="nav_contact" class="text-sm font-semibold text-slate-700 hover:text-amberbuild-600 transition-colors">Контакты</a>
+                    <a href="#contact" onclick="presetFormType('b2b')" data-i18n="nav_cta" class="inline-flex items-center justify-center px-5 py-2.5 text-sm font-bold text-industrial-950 bg-amberbuild-500 hover:bg-amberbuild-600 hover:text-white rounded-xl transition-all shadow-xs">
+                        Запросить расчёт
+                    </a>
+                </nav>
+
+                <!-- Кнопка мобильного меню -->
+                <div class="xl:hidden">
+                    <button id="mobile-menu-btn" type="button" aria-label="Меню" class="p-2.5 rounded-xl text-slate-700 hover:text-industrial-900 hover:bg-slate-100 focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мобильное меню -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#services" data-i18n="nav_services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50">Направления</a>
+            <a href="#crews" data-i18n="nav_crews" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50">Бригады</a>
+            <a href="#projects" data-i18n="nav_projects" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50">Объекты</a>
+            <a href="#career" data-i18n="nav_career" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50">Карьера</a>
+            <a href="#contact" data-i18n="nav_contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-semibold text-slate-700 hover:bg-slate-50">Контакты</a>
+            <a href="#contact" onclick="presetFormType('b2b')" data-i18n="nav_cta" class="mobile-nav-link block mt-3 text-center px-4 py-3 rounded-xl text-base font-bold text-industrial-950 bg-amberbuild-500">Запросить расчёт</a>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative bg-industrial-900 text-white overflow-hidden">
+        <!-- Тонкая инженерная сетка -->
+        <div class="absolute inset-0 opacity-10" style="background-image: linear-gradient(to right, #64748B 1px, transparent 1px), linear-gradient(to bottom, #64748B 1px, transparent 1px); background-size: 40px 40px;"></div>
+        <div class="absolute -top-24 right-0 w-96 h-96 rounded-full bg-amberbuild-500/15 blur-3xl"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Левая колонка -->
+                <div class="lg:col-span-7">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-industrial-800 border border-slate-700 text-amberbuild-500 text-xs font-bold uppercase tracking-wider mb-6">
+                        <span class="w-2 h-2 rounded-full bg-amberbuild-500 animate-pulse"></span>
+                        <span data-i18n="hero_badge">Варшава • Польша / ЕС • B2B-подряд, Кадры и IT</span>
+                    </div>
+
+                    <h1 data-i18n="hero_title" class="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.14] text-white mb-6">
+                        Строительный подряд, аутсорсинг персонала и цифровые операции в Польше
+                    </h1>
+
+                    <p data-i18n="hero_desc" class="text-base sm:text-lg text-slate-300 leading-relaxed mb-8 max-w-2xl">
+                        <strong>YUKSALISH.UZ sp. z o.o.</strong> выполняет общестроительные и отделочные работы на условиях субподряда, обеспечивает объекты укомплектованными бригадами с контролем BHP, а также развивает внутреннюю IT-инфраструктуру, учётные системы и защиту данных (GDPR / RODO).
+                    </p>
+
+                    <!-- Кнопки действий -->
+                    <div class="flex flex-wrap gap-3 mb-10">
+                        <a href="#contact" onclick="presetFormType('b2b')" class="inline-flex items-center justify-center px-6 py-3.5 text-sm font-bold text-industrial-950 bg-amberbuild-500 hover:bg-amberbuild-600 hover:text-white rounded-xl shadow-lg shadow-amberbuild-500/20 transition-all">
+                            <span data-i18n="hero_btn_primary">Запросить бригаду / подряд</span>
+                            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </a>
+                        <a href="#projects" class="inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-white bg-industrial-800 hover:bg-slate-700 border border-slate-600 rounded-xl transition-all">
+                            <span data-i18n="hero_btn_projects">Объекты в Польше</span>
+                        </a>
+                        <a href="#contact" onclick="presetFormType('hr')" class="inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-slate-200 hover:text-white bg-transparent hover:bg-industrial-800/80 border border-slate-700 rounded-xl transition-all">
+                            <span data-i18n="hero_btn_hr">Вакансии / Подбор кадров</span>
+                        </a>
+                    </div>
+
+                    <!-- Показатели -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-slate-800">
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-amberbuild-500">150+</div>
+                            <div data-i18n="stat_1" class="text-xs text-slate-400 mt-1">специалистов и бригад в штате</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">40+</div>
+                            <div data-i18n="stat_2" class="text-xs text-slate-400 mt-1">реализованных площадок в Польше</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-white">100%</div>
+                            <div data-i18n="stat_3" class="text-xs text-slate-400 mt-1">допуск BHP, ZUS и легализация</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400">VAT / EU</div>
+                            <div data-i18n="stat_4" class="text-xs text-slate-400 mt-1">прозрачный B2B-документооборот</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Правая колонка: Документальное фото строителей со смещением от центра -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden border-2 border-slate-700/80 shadow-2xl bg-industrial-800">
+                        <img
+                            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+                            alt="Строительная бригада YUKSALISH.UZ sp. z o.o. на объекте в Польше"
+                            style="object-position: 22% 34%;"
+                            class="w-full h-[360px] sm:h-[430px] object-cover"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_CREW;"
+                        >
+                        <div class="bg-industrial-950/95 backdrop-blur-md p-4 sm:p-5 border-t border-slate-700/80 flex items-center justify-between gap-4">
+                            <div>
+                                <p class="text-xs font-bold uppercase tracking-wider text-amberbuild-500" data-i18n="hero_card_tag">Операции на площадке и в офисе</p>
+                                <p class="text-sm font-semibold text-white mt-0.5" data-i18n="hero_card_title">Бригадиры, инженеры и операционная координация</p>
+                            </div>
+                            <span class="shrink-0 px-3 py-1.5 rounded-lg bg-amberbuild-500/15 border border-amberbuild-500/30 text-amberbuild-400 text-xs font-bold">
+                                Warsaw • PL
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ТРИ КЛЮЧЕВЫХ НАПРАВЛЕНИЯ ДЕЯТЕЛЬНОСТИ ==================== -->
+    <section id="services" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+                <div class="max-w-3xl">
+                    <span data-i18n="srv_kicker" class="text-xs font-bold uppercase tracking-widest text-amberbuild-600">Направления компании</span>
+                    <h2 data-i18n="srv_title" class="font-display text-3xl sm:text-4xl font-bold text-industrial-900 tracking-tight mt-2 mb-3">
+                        Строительный подряд, кадровый аутсорсинг и IT-инфраструктура
+                    </h2>
+                    <p data-i18n="srv_sub" class="text-slate-600 text-base sm:text-lg">
+                        Комплексное закрытие задач генеральных подрядчиков и корпоративных заказчиков в Польше с единым центром координации.
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-600">
+                    <span class="font-semibold text-slate-500" data-i18n="srv_mail_note">Отдел координации и HR:</span>
+                    <a href="mailto:Yuksalishhr@gmail.com" class="font-bold text-industrial-900 hover:text-amberbuild-600 ml-1">Yuksalishhr@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-7">
+                <!-- Направление 1: Строительный подряд и отделка -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+                            alt="Строительные и отделочные работы на объекте"
+                            style="object-position: 78% 36%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_BUILD;"
+                        >
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            01 • Budownictwo i Podwykonawstwo
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 data-i18n="srv_1_t" class="text-xl font-bold text-industrial-900 mb-2.5">Строительный и отделочный подряд</h3>
+                            <p data-i18n="srv_1_d" class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Выполнение монолитно-бетонных, фасадных (ETICS), кладочных и внутренних отделочных работ на условиях субподряда с поэтапной сдачей объёмов и выставлением фактур VAT.
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 pt-4 border-t border-slate-200/80 text-xs font-medium text-slate-700">
+                            <li data-i18n="srv_1_b1">• Монолит, опалубка, арматура и кладка (Silikat / Ytong)</li>
+                            <li data-i18n="srv_1_b2">• Фасады, утепление, гипсокартон и укладка керамогранита</li>
+                            <li data-i18n="srv_1_b3">• Складские комплексы, металлоконструкции и сэндвич-панели</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Направление 2: Кадровый аутсорсинг и рекрутинг -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80"
+                            alt="Рабочие строительной бригады на объекте"
+                            style="object-position: 24% 28%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_CREW;"
+                        >
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            02 • Outsourcing Kadr i HR
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 data-i18n="srv_2_t" class="text-xl font-bold text-industrial-900 mb-2.5">Аутсорсинг и рекрутинг персонала</h3>
+                            <p data-i18n="srv_2_d" class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Комплектация и оперативный вывод строительных бригад и профильных специалистов под график заказчика с полным кадровым, легализационным и административным сопровождением.
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 pt-4 border-t border-slate-200/80 text-xs font-medium text-slate-700">
+                            <li data-i18n="srv_2_b1">• Укомплектованные бригады с бригадиром (PL / RU)</li>
+                            <li data-i18n="srv_2_b2">• Оформление ZUS, медосмотров, СИЗ и инструктажей BHP</li>
+                            <li data-i18n="srv_2_b3">• Подбор кадров и координация: Yuksalishhr@gmail.com</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Направление 3: IT-инфраструктура и цифровые системы -->
+                <div class="bg-slate-50 rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-shadow flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80"
+                            alt="Инженерно-технический контроль и цифровые системы"
+                            style="object-position: 75% 42%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_IT;"
+                        >
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            03 • Infrastruktura IT i Systemy
+                        </span>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 data-i18n="srv_3_t" class="text-xl font-bold text-industrial-900 mb-2.5">IT-инфраструктура и цифровые системы</h3>
+                            <p data-i18n="srv_3_d" class="text-sm text-slate-600 leading-relaxed mb-4">
+                                Сопровождение внутренних CRM/ERP-процессов и электронного документооборота по объектам и кадрам, администрирование корпоративной сети, резервного копирования и защита персональных данных (GDPR / RODO).
+                            </p>
+                        </div>
+                        <ul class="space-y-1.5 pt-4 border-t border-slate-200/80 text-xs font-medium text-slate-700">
+                            <li data-i18n="srv_3_b1">• Учётные системы, контроль доступа и резервирование данных</li>
+                            <li data-i18n="srv_3_b2">• Соответствие требованиям защиты данных GDPR (RODO) в ЕС</li>
+                            <li data-i18n="srv_3_b3">• Поддержка корпоративной сети и информационной безопасности</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ПРОФИЛЬНЫЕ БРИГАДЫ НА ОБЪЕКТАХ ==================== -->
+    <section id="crews" class="py-16 sm:py-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span data-i18n="crw_kicker" class="text-xs font-bold uppercase tracking-widest text-amberbuild-600">Кадровый ресурс</span>
+                <h2 data-i18n="crw_title" class="font-display text-3xl sm:text-4xl font-bold text-industrial-900 tracking-tight mt-2 mb-3">
+                    Профильные строительные бригады
+                </h2>
+                <p data-i18n="crw_sub" class="text-slate-600 text-base sm:text-lg">
+                    Каждая бригада укомплектована опытным мастером, базовым электроинструментом и средствами индивидуальной защиты согласно польским нормам BHP.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Бригада 1 -->
+                <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col">
+                    <div class="relative h-44 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=700&q=80"
+                            alt="Монолитчики и арматурщики на стройке"
+                            style="object-position: 26% 35%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_CREW;"
+                        >
+                        <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            8–25 чел.
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <h3 data-i18n="crw_1_t" class="text-base font-bold text-industrial-900 mb-2">Монолитчики и арматурщики</h3>
+                        <p data-i18n="crw_1_d" class="text-xs text-slate-600 leading-relaxed">
+                            Вязка арматурных каркасов, монтаж системной опалубки (Peri, Doka), приёмка и уход за бетоном на жилых и промышленных каркасах.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Бригада 2 -->
+                <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col">
+                    <div class="relative h-44 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=700&q=80"
+                            alt="Каменщики и фасадчики на лесах"
+                            style="object-position: 74% 38%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_BUILD;"
+                        >
+                        <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            6–20 чел.
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <h3 data-i18n="crw_2_t" class="text-base font-bold text-industrial-900 mb-2">Каменщики и фасадчики</h3>
+                        <p data-i18n="crw_2_d" class="text-xs text-slate-600 leading-relaxed">
+                            Кладка стен и перегородок из силиката и газобетона, монтаж фасадных лесов, утепление минеральной ватой и пенополистиролом.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Бригада 3 -->
+                <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col">
+                    <div class="relative h-44 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=700&q=80"
+                            alt="Бригада внутренней отделки и ГКЛ"
+                            style="object-position: 20% 58%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_BUILD;"
+                        >
+                        <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            6–18 чел.
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <h3 data-i18n="crw_3_t" class="text-base font-bold text-industrial-900 mb-2">Внутренняя отделка и ГКЛ</h3>
+                        <p data-i18n="crw_3_d" class="text-xs text-slate-600 leading-relaxed">
+                            Монтаж перегородок и подвесных потолков из гипсокартона, машинная шпаклёвка и покраска, укладка широкоформатного керамогранита.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Бригада 4 -->
+                <div class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-md transition-all flex flex-col">
+                    <div class="relative h-44 overflow-hidden bg-slate-200">
+                        <img
+                            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=700&q=80"
+                            alt="Монтажники металлоконструкций и ангаров"
+                            style="object-position: 78% 45%;"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src=INLINE_SVG_CREW;"
+                        >
+                        <span class="absolute bottom-2.5 left-2.5 px-2.5 py-0.5 rounded bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            8–16 чел.
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1">
+                        <h3 data-i18n="crw_4_t" class="text-base font-bold text-industrial-900 mb-2">Монтажники металлоконструкций</h3>
+                        <p data-i18n="crw_4_d" class="text-xs text-slate-600 leading-relaxed">
+                            Сборка каркасов складских и производственных ангаров, монтаж стеновых и кровельных сэндвич-панелей, доборных элементов.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ГАЛЕРЕЯ ОБЪЕКТОВ В ПОЛЬШЕ ==================== -->
+    <section id="projects" class="py-16 sm:py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                <div>
+                    <span data-i18n="prj_kicker" class="text-xs font-bold uppercase tracking-widest text-amberbuild-600">География работ</span>
+                    <h2 data-i18n="prj_title" class="font-display text-3xl sm:text-4xl font-bold text-industrial-900 tracking-tight mt-2">
+                        Наши объекты в Польше
+                    </h2>
+                    <p data-i18n="prj_sub" class="text-slate-600 text-base mt-2 max-w-2xl">
+                        Региональные жилые, складские и коммерческие площадки. Нажмите на любую карточку для просмотра состава работ и численности бригады.
+                    </p>
+                </div>
+
+                <!-- Фильтры по категориям -->
+                <div class="flex flex-wrap gap-2" id="project-filters">
+                    <button type="button" data-filter="all" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-industrial-900 text-white transition-colors cursor-pointer" data-i18n="flt_all">Все объекты (8)</button>
+                    <button type="button" data-filter="facades" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="flt_fac">Фасады и монолит</button>
+                    <button type="button" data-filter="commercial" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="flt_com">Коммерция и отделка</button>
+                    <button type="button" data-filter="logistics" class="filter-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="flt_log">Логистика и цеха</button>
+                </div>
+            </div>
+
+            <!-- Сетка объектов (рендерится JS) -->
+            <div id="projects-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- ==================== КАРЬЕРА И РАЗВИТИЕ В КОМПАНИИ ==================== -->
+    <section id="career" class="py-16 sm:py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-10 shadow-xs">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8">
+                        <span data-i18n="car_kicker" class="text-xs font-bold uppercase tracking-widest text-amberbuild-600">Команда и подбор персонала</span>
+                        <h2 data-i18n="car_title" class="font-display text-2xl sm:text-3xl font-bold text-industrial-900 tracking-tight mt-2 mb-3">
+                            Карьера и развитие в YUKSALISH.UZ sp. z o.o.
+                        </h2>
+                        <p data-i18n="car_desc" class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5">
+                            Мы приглашаем как квалифицированных строительных специалистов и бригадиров, так и начинающих специалистов на позиции координаторов, ассистентов HR, специалистов по охране труда и младших IT-администраторов с адаптацией под руководством наставников компании.
+                        </p>
+                        <div class="grid sm:grid-cols-3 gap-3 text-xs">
+                            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="font-bold text-industrial-900 mb-1" data-i18n="car_b1_t">Строительные бригады</div>
+                                <p class="text-slate-600" data-i18n="car_b1_d">Каменщики, арматурщики, фасадчики, отделочники и монтажники.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="font-bold text-industrial-900 mb-1" data-i18n="car_b2_t">HR и координация</div>
+                                <p class="text-slate-600" data-i18n="car_b2_d">Специалисты по подбору персонала, документообороту и сопровождению объектов.</p>
+                            </div>
+                            <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80">
+                                <div class="font-bold text-industrial-900 mb-1" data-i18n="car_b3_t">IT и цифровые процессы</div>
+                                <p class="text-slate-600" data-i18n="car_b3_d">Младшие специалисты по поддержке систем, учёту данных и комплаенсу.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-4 bg-slate-50 rounded-2xl border border-slate-200 p-6">
+                        <div class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-1" data-i18n="car_box_tag">Отдел кадров / HR</div>
+                        <p class="text-base font-bold text-industrial-900 mb-2" data-i18n="car_box_t">Отправьте резюме или заявку</p>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4" data-i18n="car_box_d">
+                            Укажите желаемую позицию, опыт работы или направление стажировки/адаптации — мы свяжемся с вами в рабочее время.
+                        </p>
+                        <div class="space-y-2.5">
+                            <a href="#contact" onclick="presetFormType('career')" class="w-full inline-flex items-center justify-center px-4 py-3 rounded-xl bg-industrial-900 hover:bg-industrial-800 text-white text-xs font-bold transition-colors">
+                                <span data-i18n="car_btn">Заполнить анкету кандидата</span>
+                            </a>
+                            <a href="mailto:Yuksalishhr@gmail.com" class="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:border-amberbuild-500 text-industrial-900 text-xs font-bold transition-colors">
+                                Yuksalishhr@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== КОНТАКТЫ И ФОРМА ЗАЯВКИ ==================== -->
+    <section id="contact" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mb-12">
+                <span data-i18n="cnt_kicker" class="text-xs font-bold uppercase tracking-widest text-amberbuild-600">Связь и реквизиты</span>
+                <h2 data-i18n="cnt_title" class="font-display text-3xl sm:text-4xl font-bold text-industrial-900 tracking-tight mt-2 mb-3">
+                    Контакты и форма обращения
+                </h2>
+                <p data-i18n="cnt_sub" class="text-slate-600 text-base">
+                    Направьте запрос по строительному подряду, аутсорсингу персонала, IT-сопровождению или трудоустройству на <strong>Yuksalishhr@gmail.com</strong>.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <!-- Левая колонка: Реквизиты YUKSALISH.UZ sp. z o.o. -->
+                <div class="lg:col-span-5 bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8">
+                    <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-200">
+                        <div>
+                            <h3 class="text-lg font-extrabold text-industrial-900">YUKSALISH.UZ sp. z o.o.</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">KRS • NIP • REGON • Warszawa</p>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">
+                            Active Sp. z o.o.
+                        </span>
+                    </div>
+
+                    <dl class="space-y-3 text-sm">
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium" data-i18n="reg_addr">Адрес:</dt>
+                            <dd class="text-industrial-900 font-semibold text-right">Podmiejska 20, 01-498 Warszawa, Poland</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium">NIP:</dt>
+                            <dd class="font-mono font-bold text-industrial-900">5223332173</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium">REGON:</dt>
+                            <dd class="font-mono font-bold text-industrial-900">541469011</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium">KRS:</dt>
+                            <dd class="font-mono font-bold text-industrial-900">0001167778</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium" data-i18n="reg_dir">Руководитель:</dt>
+                            <dd class="font-semibold text-industrial-900">Jobirbek Nematov, Director</dd>
+                        </div>
+                        <div class="flex justify-between gap-4 py-1.5 border-b border-slate-200/70">
+                            <dt class="text-slate-500 font-medium" data-i18n="reg_tel">Телефон:</dt>
+                            <dd><a href="tel:+48604388974" class="font-bold text-amberbuild-700 hover:underline">+48 604 388 974</a></dd>
+                        </div>
+                        <div class="pt-2">
+                            <dt class="text-slate-500 font-medium mb-1.5" data-i18n="reg_mail">Контактный E-mail:</dt>
+                            <dd class="flex items-center justify-between gap-2 p-3 rounded-xl bg-white border border-slate-200">
+                                <a href="mailto:Yuksalishhr@gmail.com" class="font-bold text-industrial-900 hover:text-amberbuild-600 break-all">
+                                    Yuksalishhr@gmail.com
+                                </a>
+                                <button type="button" onclick="copyEmailAddress()" class="shrink-0 px-2.5 py-1.5 rounded-lg bg-amberbuild-500/15 text-amberbuild-700 hover:bg-amberbuild-500 hover:text-white text-xs font-bold transition-colors cursor-pointer" data-i18n="btn_copy">
+                                    Копировать
+                                </button>
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Правая колонка: Форма заявки -->
+                <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+                    <h3 data-i18n="frm_title" class="text-xl font-bold text-industrial-900 mb-2">Форма заявки</h3>
+                    <p data-i18n="frm_desc" class="text-sm text-slate-600 mb-6">
+                        Выберите категорию обращения — данные сформируют письмо на <strong>Yuksalishhr@gmail.com</strong> и сводку для копирования.
+                    </p>
+
+                    <form id="inquiry-form" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="req-type" data-i18n="lbl_type" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Категория запроса *</label>
+                                <select id="req-type" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm font-medium text-industrial-900 bg-white focus:outline-none focus:ring-2 focus:ring-amberbuild-500">
+                                    <option value="b2b" data-i18n="opt_b2b">Строительный подряд / Бригада (B2B)</option>
+                                    <option value="hr" data-i18n="opt_hr">Аутсорсинг персонала (Заказчик)</option>
+                                    <option value="it" data-i18n="opt_it">IT-инфраструктура / Цифровые системы</option>
+                                    <option value="career" data-i18n="opt_car">Карьера / Вакансии / Стажировка кандидата</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="req-org" data-i18n="lbl_org" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Имя / Компания *</label>
+                                <input type="text" id="req-org" required placeholder="Firma Sp. z o.o. / Jan Kowalski" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-industrial-900 focus:outline-none focus:ring-2 focus:ring-amberbuild-500">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="req-contact" data-i18n="lbl_cnt" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Телефон или E-mail для ответа *</label>
+                                <input type="text" id="req-contact" required placeholder="+48 ... / contact@company.pl" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-industrial-900 focus:outline-none focus:ring-2 focus:ring-amberbuild-500">
+                            </div>
+                            <div>
+                                <label for="req-period" data-i18n="lbl_prd" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Город или сроки</label>
+                                <input type="text" id="req-period" placeholder="Warszawa / Wrocław / Q2 2026" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-industrial-900 focus:outline-none focus:ring-2 focus:ring-amberbuild-500">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="req-msg" data-i18n="lbl_msg" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">Детали запроса *</label>
+                            <textarea id="req-msg" rows="4" required placeholder="Опишите объём строительных работ, требуемый состав бригады, задачи по IT-системам или желаемую должность..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm text-industrial-900 focus:outline-none focus:ring-2 focus:ring-amberbuild-500"></textarea>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                            <button type="submit" class="flex-1 inline-flex items-center justify-center px-6 py-3.5 text-sm font-bold text-industrial-950 bg-amberbuild-500 hover:bg-amberbuild-600 hover:text-white rounded-xl transition-all shadow-xs cursor-pointer">
+                                <span data-i18n="btn_send">Подготовить и отправить</span>
+                                <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </button>
+                            <a href="mailto:Yuksalishhr@gmail.com" class="inline-flex items-center justify-center px-5 py-3.5 text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 rounded-xl transition-colors">
+                                <span data-i18n="btn_mailto">Открыть почту</span>
+                            </a>
+                        </div>
+                    </form>
+
+                    <!-- Сводка после отправки формы -->
+                    <div id="form-feedback" class="hidden mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm">
+                        <div class="flex items-start justify-between gap-3">
+                            <div>
+                                <p class="font-bold" data-i18n="fb_title">Запрос сформирован для отправки на Yuksalishhr@gmail.com</p>
+                                <p id="form-feedback-body" class="mt-1 text-emerald-800 text-xs"></p>
+                            </div>
+                            <button type="button" onclick="copyLastSummary()" class="shrink-0 px-3 py-1.5 rounded-lg bg-emerald-700 text-white text-xs font-bold hover:bg-emerald-800 transition-colors cursor-pointer" data-i18n="btn_copy_summary">
+                                Скопировать текст
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ЧИСТЫЙ КОРПОРАТИВНЫЙ FOOTER ==================== -->
+    <footer class="bg-industrial-950 text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-slate-800">
+                <div>
+                    <div class="flex items-center space-x-2.5 text-white font-display font-extrabold text-lg">
+                        <span class="w-8 h-8 rounded-lg bg-amberbuild-500 text-industrial-950 flex items-center justify-center text-sm font-black">YU</span>
+                        <span>YUKSALISH.UZ sp. z o.o.</span>
+                    </div>
+                    <p data-i18n="ftr_desc" class="text-sm text-slate-400 mt-3 leading-relaxed">
+                        Строительный субподряд, кадровый аутсорсинг и IT-инфраструктура с защитой данных GDPR/RODO на территории Республики Польша.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 data-i18n="ftr_cnt" class="text-xs font-bold uppercase tracking-wider text-white mb-3">Контакты</h4>
+                    <p class="text-sm leading-relaxed">
+                        Podmiejska 20, 01-498 Warszawa, Poland<br>
+                        Tel.: <a href="tel:+48604388974" class="text-slate-200 hover:text-amberbuild-500">+48 604 388 974</a><br>
+                        E-mail: <a href="mailto:Yuksalishhr@gmail.com" class="text-amberbuild-500 hover:underline">Yuksalishhr@gmail.com</a>
+                    </p>
+                </div>
+
+                <div>
+                    <h4 data-i18n="ftr_reg" class="text-xs font-bold uppercase tracking-wider text-white mb-3">Реквизиты</h4>
+                    <p class="text-sm font-mono leading-relaxed text-slate-300">
+                        NIP: 5223332173<br>
+                        REGON: 541469011<br>
+                        KRS: 0001167778<br>
+                        Zarząd: Jobirbek Nematov
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-3">
+                <p>&copy; 2026 YUKSALISH.UZ sp. z o.o. All rights reserved.</p>
+                <p>Warszawa, Poland • EU</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== МОДАЛЬНОЕ ОКНО ПРОСМОТРА ОБЪЕКТА ==================== -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-industrial-950/80 backdrop-blur-xs p-4" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200">
+            <div class="relative h-64 sm:h-72 bg-slate-200">
+                <img id="modal-img" src="" alt="" class="w-full h-full object-cover">
+                <button type="button" onclick="closeProjectModal()" aria-label="Закрыть" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-industrial-950/85 text-white hover:bg-amberbuild-500 hover:text-industrial-950 flex items-center justify-center transition-colors cursor-pointer">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+                <span id="modal-badge" class="absolute bottom-4 left-4 px-3 py-1 rounded-lg bg-amberbuild-500 text-industrial-950 text-xs font-extrabold uppercase"></span>
+            </div>
+            <div class="p-6 sm:p-7">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span id="modal-loc" class="text-xs font-bold uppercase tracking-wider text-amberbuild-600"></span>
+                    <span id="modal-year" class="text-xs font-mono font-semibold text-slate-500"></span>
+                </div>
+                <h3 id="modal-title" class="text-xl sm:text-2xl font-extrabold text-industrial-900 mb-3"></h3>
+                <p id="modal-desc" class="text-sm sm:text-base text-slate-600 leading-relaxed mb-5"></p>
+
+                <div class="grid grid-cols-2 gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 text-sm mb-6">
+                    <div>
+                        <span class="block text-xs text-slate-500" data-i18n="mdl_team">Состав бригады:</span>
+                        <strong id="modal-team" class="text-industrial-900"></strong>
+                    </div>
+                    <div>
+                        <span class="block text-xs text-slate-500" data-i18n="mdl_scope">Объём / Формат:</span>
+                        <strong id="modal-scope" class="text-industrial-900"></strong>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-end gap-3">
+                    <button type="button" onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer" data-i18n="btn_close">
+                        Закрыть
+                    </button>
+                    <a href="#contact" onclick="closeProjectModal(); presetFormType('b2b');" class="px-5 py-2.5 rounded-xl text-sm font-bold text-industrial-950 bg-amberbuild-500 hover:bg-amberbuild-600 hover:text-white transition-colors" data-i18n="mdl_cta">
+                        Запросить по объекту
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== ВСПЛЫВАЮЩЕЕ УВЕДОМЛЕНИЕ ==================== -->
+    <div id="toast-banner" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-industrial-900 text-white text-sm font-semibold shadow-xl border border-slate-700">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+        <span id="toast-text">Yuksalishhr@gmail.com</span>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Встроенные SVG-фолбэки при отсутствии внешнего соединения
+        const INLINE_SVG_CREW = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='550' viewBox='0 0 800 550'><rect fill='%23111c33' width='800' height='550'/><rect fill='%23f59e0b' x='64' y='415' width='160' height='6' rx='3'/><text fill='%23ffffff' font-family='sans-serif' font-size='22' font-weight='bold' x='64' y='372'>YUKSALISH.UZ sp. z o.o.</text><text fill='%2394a3b8' font-family='sans-serif' font-size='15' x='64' y='398'>Строительные бригады и объекты • Польша</text></svg>";
+        const INLINE_SVG_BUILD = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='550' viewBox='0 0 800 550'><rect fill='%231e2d4a' width='800' height='550'/><rect fill='%23f59e0b' x='64' y='415' width='160' height='6' rx='3'/><text fill='%23ffffff' font-family='sans-serif' font-size='22' font-weight='bold' x='64' y='372'>Podwykonawstwo Budowlane</text><text fill='%23cbd5e1' font-family='sans-serif' font-size='15' x='64' y='398'>Фасады, монолит и отделка • Warszawa</text></svg>";
+        const INLINE_SVG_IT = "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='550' viewBox='0 0 800 550'><rect fill='%230b1324' width='800' height='550'/><rect fill='%23f59e0b' x='64' y='415' width='160' height='6' rx='3'/><text fill='%23ffffff' font-family='sans-serif' font-size='22' font-weight='bold' x='64' y='372'>Infrastruktura IT i Systemy</text><text fill='%2394a3b8' font-family='sans-serif' font-size='15' x='64' y='398'>YUKSALISH.UZ sp. z o.o. • Warszawa</text></svg>";
+
+        // 8 региональных и промышленных объектов в Польше со смещённым кадрированием (object-position)
+        const PROJECTS_DATA = [
+            {
+                id: 1,
+                category: 'facades',
+                image: 'https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=900&q=80',
+                pos: '22% 38%',
+                loc: { ru: 'Варшава — Wola', pl: 'Warszawa — Wola', en: 'Warsaw — Wola' },
+                year: '2025 – 2026',
+                badge: { ru: 'Фасад и леса', pl: 'Elewacja', en: 'Facade' },
+                title: {
+                    ru: 'Утепление фасада жилого корпуса (Wola)',
+                    pl: 'Ocieplenie elewacji budynku mieszkalnego (Wola)',
+                    en: 'Residential Block Facade Insulation (Wola)'
+                },
+                desc: {
+                    ru: 'Монтаж фасадных лесов, утепление минеральной ватой, армирование сеткой, нанесение декоративной штукатурки и монтаж отливов с соблюдением норм BHP.',
+                    pl: 'Montaż rusztowań, ocieplenie wełną mineralną, siatka zbrojąca, tynk strukturalny oraz obróbki blacharskie zgodnie z BHP.',
+                    en: 'Scaffolding erection, mineral wool insulation, mesh reinforcement, exterior plastering, and flashing under BHP standards.'
+                },
+                team: { ru: '14 фасадчиков + бригадир', pl: '14 elewacjonistów + brygadzista', en: '14 facade workers + foreman' },
+                scope: '4 200 m² • ETICS'
+            },
+            {
+                id: 2,
+                category: 'logistics',
+                image: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80',
+                pos: '78% 42%',
+                loc: { ru: 'Вроцлав — Psie Pole', pl: 'Wrocław — Psie Pole', en: 'Wrocław — Psie Pole' },
+                year: '2025',
+                badge: { ru: 'Логистика и склад', pl: 'Magazyn', en: 'Logistics' },
+                title: {
+                    ru: 'Сэндвич-панели складского терминала',
+                    pl: 'Obudowa z płyt warstwowych hali',
+                    en: 'Logistics Terminal Sandwich Panel Cladding'
+                },
+                desc: {
+                    ru: 'Монтаж стеновых и кровельных сэндвич-панелей, герметизация стыков и установка фасонных элементов на площадке в районе Псе-Поле.',
+                    pl: 'Montaż ściennych i dachowych płyt warstwowych, uszczelnianie połączeń oraz obróbek na terenie Psie Pole.',
+                    en: 'Wall and roof sandwich panel installation, joint sealing, and perimeter flashing at the Psie Pole site.'
+                },
+                team: { ru: '16 монтажников', pl: '16 monterów', en: '16 assemblers' },
+                scope: '6 800 m² • B2B Subcontract'
+            },
+            {
+                id: 3,
+                category: 'commercial',
+                image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80',
+                pos: '18% 60%',
+                loc: { ru: 'Гданьск — Letnica', pl: 'Gdańsk — Letnica', en: 'Gdańsk — Letnica' },
+                year: '2026',
+                badge: { ru: 'Отделка и плитка', pl: 'Wykończenia', en: 'Fit-Out' },
+                title: {
+                    ru: 'Внутренняя отделка и керамогранит (Letnica)',
+                    pl: 'Prace wykończeniowe i gres (Letnica)',
+                    en: 'Interior Fit-Out & Porcelain Tiling (Letnica)'
+                },
+                desc: {
+                    ru: 'Укладка напольной и настенной плитки, подготовка оснований, малярные и чистовые работы в коммерческо-жилом комплексе в Летнице.',
+                    pl: 'Układanie glazury i gresu, przygotowanie podłoży, prace malarskie i wykończeniowe w dzielnicy Letnica.',
+                    en: 'Wall and floor tiling, substrate preparation, painting, and finishing works in the Letnica district.'
+                },
+                team: { ru: '12 отделочников', pl: '12 wykończeniowców', en: '12 finishers' },
+                scope: '3 450 m² • Interior'
+            },
+            {
+                id: 4,
+                category: 'facades',
+                image: 'https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=900&q=80',
+                pos: '82% 35%',
+                loc: { ru: 'Познань — Franowo', pl: 'Poznań — Franowo', en: 'Poznań — Franowo' },
+                year: '2025',
+                badge: { ru: 'Монолит и арматура', pl: 'Żelbet', en: 'Monolith' },
+                title: {
+                    ru: 'Арматурные и бетонные работы (Franowo)',
+                    pl: 'Prace zbrojeniowe i betonowe (Franowo)',
+                    en: 'Rebar & Concrete Works (Franowo)'
+                },
+                desc: {
+                    ru: 'Вязка арматурных каркасов, установка опалубки и бетонирование перекрытий и колонн в промышленной зоне Франово.',
+                    pl: 'Wiązanie zbrojenia, montaż szalunków oraz betonowanie stropów i słupów w strefie Franowo.',
+                    en: 'Rebar cage tying, formwork setup, and structural slab and column pouring in the Franowo zone.'
+                },
+                team: { ru: '20 монолитчиков', pl: '20 zbrojarzy-betoniarzy', en: '20 concrete workers' },
+                scope: '1 950 m³ • Concrete'
+            },
+            {
+                id: 5,
+                category: 'commercial',
+                image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80',
+                pos: '26% 56%',
+                loc: { ru: 'Краков — Podgórze', pl: 'Kraków — Podgórze', en: 'Kraków — Podgórze' },
+                year: '2025 – 2026',
+                badge: { ru: 'Офис и ГКЛ', pl: 'Biuro / GK', en: 'Office / Drywall' },
+                title: {
+                    ru: 'Перегородки ГКЛ и отделка офисов (Podgórze)',
+                    pl: 'Ścianki GK i wykończenie biur (Podgórze)',
+                    en: 'Drywall Partitions & Office Fit-Out (Podgórze)'
+                },
+                desc: {
+                    ru: 'Монтаж акустических перегородок и подвесных потолков, подготовка кабельных трасс и чистовая отделка офисного блока.',
+                    pl: 'Montaż ścianek akustycznych i sufitów podwieszanych, przygotowanie tras kablowych oraz wykończenie biura.',
+                    en: 'Acoustic partition and suspended ceiling installation, cable route prep, and commercial office finishing.'
+                },
+                team: { ru: '10 монтажников GK', pl: '10 monterów GK', en: '10 drywall installers' },
+                scope: '2 100 m² • Commercial'
+            },
+            {
+                id: 6,
+                category: 'facades',
+                image: 'https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&w=900&q=80',
+                pos: '75% 60%',
+                loc: { ru: 'Катовице — Ligota', pl: 'Katowice — Ligota', en: 'Katowice — Ligota' },
+                year: '2025',
+                badge: { ru: 'Кладка стен', pl: 'Murarka', en: 'Masonry' },
+                title: {
+                    ru: 'Кладочные работы из силиката (Ligota)',
+                    pl: 'Prace murarskie z silikatów (Ligota)',
+                    en: 'Silicate Masonry Works (Ligota)'
+                },
+                desc: {
+                    ru: 'Возведение наружных и межквартирных стен из силикатных блоков с лазерным контролем геометрии и перевязки швов.',
+                    pl: 'Wznoszenie ścian zewnętrznych i działowych z bloczków silikatowych z kontrolą geometrii.',
+                    en: 'Exterior and partition silicate block wall construction with laser geometry and bond checks.'
+                },
+                team: { ru: '15 каменщиков', pl: '15 murarzy', en: '15 masons' },
+                scope: '5 400 m² • Masonry'
+            },
+            {
+                id: 7,
+                category: 'logistics',
+                image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=900&q=80',
+                pos: '28% 30%',
+                loc: { ru: 'Лодзь — Widzew', pl: 'Łódź — Widzew', en: 'Łódź — Widzew' },
+                year: '2024 – 2025',
+                badge: { ru: 'Цех и ремонт', pl: 'Hala / Remont', en: 'Industrial Bay' },
+                title: {
+                    ru: 'Модернизация производственного цеха (Widzew)',
+                    pl: 'Modernizacja hali produkcyjnej (Widzew)',
+                    en: 'Production Hall Refurbishment (Widzew)'
+                },
+                desc: {
+                    ru: 'Демонтаж устаревших конструкций, выравнивание промышленных полов, монтаж металлоэлементов и ремонт производственных помещений.',
+                    pl: 'Demontaż starych konstrukcji, wyrównanie posadzek przemysłowych, prace ślusarskie i remont hali.',
+                    en: 'Legacy structure dismantling, industrial floor leveling, steelwork assembly, and production bay renovation.'
+                },
+                team: { ru: '14 специалистов', pl: '14 pracowników', en: '14 specialists' },
+                scope: '3 100 m² • Industrial'
+            },
+            {
+                id: 8,
+                category: 'commercial',
+                image: 'https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=900&q=80',
+                pos: '79% 48%',
+                loc: { ru: 'Щецин — Prawobrzeże', pl: 'Szczecin — Prawobrzeże', en: 'Szczecin — Prawobrzeże' },
+                year: '2026',
+                badge: { ru: 'Комплексный подряд', pl: 'Kompleksowo', en: 'Turnkey Crew' },
+                title: {
+                    ru: 'Реконструкция административного корпуса',
+                    pl: 'Przebudowa budynku administracyjnego',
+                    en: 'Administrative Building Reconstruction'
+                },
+                desc: {
+                    ru: 'Перепланировка этажей, устройство инженерных ниш, штукатурно-малярные работы и монтаж напольных покрытий.',
+                    pl: 'Przebudowa kondygnacji, szachty instalacyjne, tynkowanie, malowanie oraz montaż posadzek.',
+                    en: 'Floor layout reconfiguration, MEP shaft framing, plastering, painting, and floor covering installation.'
+                },
+                team: { ru: '12 специалистов', pl: '12 specjalistów', en: '12 specialists' },
+                scope: '2 650 m² • Commercial'
+            }
+        ];
+
+        // Словарь RU / PL / EN
+        const I18N = {
+            ru: {
+                brand_sub: 'Строительный подряд • Кадры • IT-системы • Польша',
+                nav_services: 'Направления',
+                nav_crews: 'Бригады',
+                nav_projects: 'Объекты',
+                nav_career: 'Карьера',
+                nav_contact: 'Контакты',
+                nav_cta: 'Запросить расчёт',
+                hero_badge: 'Варшава • Польша / ЕС • B2B-подряд, Кадры и IT',
+                hero_title: 'Строительный подряд, аутсорсинг персонала и цифровые операции в Польше',
+                hero_desc: 'YUKSALISH.UZ sp. z o.o. выполняет общестроительные и отделочные работы на условиях субподряда, обеспечивает объекты укомплектованными бригадами с контролем BHP, а также развивает внутреннюю IT-инфраструктуру, учётные системы и защиту данных (GDPR / RODO).',
+                hero_btn_primary: 'Запросить бригаду / подряд',
+                hero_btn_projects: 'Объекты в Польше',
+                hero_btn_hr: 'Вакансии / Подбор кадров',
+                stat_1: 'специалистов и бригад в штате',
+                stat_2: 'реализованных площадок в Польше',
+                stat_3: 'допуск BHP, ZUS и легализация',
+                stat_4: 'прозрачный B2B-документооборот',
+                hero_card_tag: 'Операции на площадке и в офисе',
+                hero_card_title: 'Бригадиры, инженеры и операционная координация',
+                srv_kicker: 'Направления компании',
+                srv_title: 'Строительный подряд, кадровый аутсорсинг и IT-инфраструктура',
+                srv_sub: 'Комплексное закрытие задач генеральных подрядчиков и корпоративных заказчиков в Польше с единым центром координации.',
+                srv_mail_note: 'Отдел координации и HR:',
+                srv_1_t: 'Строительный и отделочный подряд',
+                srv_1_d: 'Выполнение монолитно-бетонных, фасадных (ETICS), кладочных и внутренних отделочных работ на условиях субподряда с поэтапной сдачей объёмов и выставлением фактур VAT.',
+                srv_1_b1: '• Монолит, опалубка, арматура и кладка (Silikat / Ytong)',
+                srv_1_b2: '• Фасады, утепление, гипсокартон и укладка керамогранита',
+                srv_1_b3: '• Складские комплексы, металлоконструкции и сэндвич-панели',
+                srv_2_t: 'Аутсорсинг и рекрутинг персонала',
+                srv_2_d: 'Комплектация и оперативный вывод строительных бригад и профильных специалистов под график заказчика с полным кадровым, легализационным и административным сопровождением.',
+                srv_2_b1: '• Укомплектованные бригады с бригадиром (PL / RU)',
+                srv_2_b2: '• Оформление ZUS, медосмотров, СИЗ и инструктажей BHP',
+                srv_2_b3: '• Подбор кадров и координация: Yuksalishhr@gmail.com',
+                srv_3_t: 'IT-инфраструктура и цифровые системы',
+                srv_3_d: 'Сопровождение внутренних CRM/ERP-процессов и электронного документооборота по объектам и кадрам, администрирование корпоративной сети, резервного копирования и защита персональных данных (GDPR / RODO).',
+                srv_3_b1: '• Учётные системы, контроль доступа и резервирование данных',
+                srv_3_b2: '• Соответствие требованиям защиты данных GDPR (RODO) в ЕС',
+                srv_3_b3: '• Поддержка корпоративной сети и информационной безопасности',
+                crw_kicker: 'Кадровый ресурс',
+                crw_title: 'Профильные строительные бригады',
+                crw_sub: 'Каждая бригада укомплектована опытным мастером, базовым электроинструментом и средствами индивидуальной защиты согласно польским нормам BHP.',
+                crw_1_t: 'Монолитчики и арматурщики',
+                crw_1_d: 'Вязка арматурных каркасов, монтаж системной опалубки (Peri, Doka), приёмка и уход за бетоном на жилых и промышленных каркасах.',
+                crw_2_t: 'Каменщики и фасадчики',
+                crw_2_d: 'Кладка стен и перегородок из силиката и газобетона, монтаж фасадных лесов, утепление минеральной ватой и пенополистиролом.',
+                crw_3_t: 'Внутренняя отделка и ГКЛ',
+                crw_3_d: 'Монтаж перегородок и подвесных потолков из гипсокартона, машинная шпаклёвка и покраска, укладка широкоформатного керамогранита.',
+                crw_4_t: 'Монтажники металлоконструкций',
+                crw_4_d: 'Сборка каркасов складских и производственных ангаров, монтаж стеновых и кровельных сэндвич-панелей, доборных элементов.',
+                prj_kicker: 'География работ',
+                prj_title: 'Наши объекты в Польше',
+                prj_sub: 'Региональные жилые, складские и коммерческие площадки. Нажмите на любую карточку для просмотра состава работ и численности бригады.',
+                flt_all: 'Все объекты (8)',
+                flt_fac: 'Фасады и монолит',
+                flt_com: 'Коммерция и отделка',
+                flt_log: 'Логистика и цеха',
+                car_kicker: 'Команда и подбор персонала',
+                car_title: 'Карьера и развитие в YUKSALISH.UZ sp. z o.o.',
+                car_desc: 'Мы приглашаем как квалифицированных строительных специалистов и бригадиров, так и начинающих специалистов на позиции координаторов, ассистентов HR, специалистов по охране труда и младших IT-администраторов с адаптацией под руководством наставников компании.',
+                car_b1_t: 'Строительные бригады',
+                car_b1_d: 'Каменщики, арматурщики, фасадчики, отделочники и монтажники.',
+                car_b2_t: 'HR и координация',
+                car_b2_d: 'Специалисты по подбору персонала, документообороту и сопровождению объектов.',
+                car_b3_t: 'IT и цифровые процессы',
+                car_b3_d: 'Младшие специалисты по поддержке систем, учёту данных и комплаенсу.',
+                car_box_tag: 'Отдел кадров / HR',
+                car_box_t: 'Отправьте резюме или заявку',
+                car_box_d: 'Укажите желаемую позицию, опыт работы или направление стажировки/адаптации — мы свяжемся с вами в рабочее время.',
+                car_btn: 'Заполнить анкету кандидата',
+                cnt_kicker: 'Связь и реквизиты',
+                cnt_title: 'Контакты и форма обращения',
+                cnt_sub: 'Направьте запрос по строительному подряду, аутсорсингу персонала, IT-сопровождению или трудоустройству на Yuksalishhr@gmail.com.',
+                reg_addr: 'Адрес:',
+                reg_dir: 'Руководитель:',
+                reg_tel: 'Телефон:',
+                reg_mail: 'Контактный E-mail:',
+                btn_copy: 'Копировать',
+                frm_title: 'Форма заявки',
+                frm_desc: 'Выберите категорию обращения — данные сформируют письмо на Yuksalishhr@gmail.com и сводку для копирования.',
+                lbl_type: 'Категория запроса *',
+                opt_b2b: 'Строительный подряд / Бригада (B2B)',
+                opt_hr: 'Аутсорсинг персонала (Заказчик)',
+                opt_it: 'IT-инфраструктура / Цифровые системы',
+                opt_car: 'Карьера / Вакансии / Стажировка кандидата',
+                lbl_org: 'Имя / Компания *',
+                lbl_cnt: 'Телефон или E-mail для ответа *',
+                lbl_prd: 'Город или сроки',
+                lbl_msg: 'Детали запроса *',
+                btn_send: 'Подготовить и отправить',
+                btn_mailto: 'Открыть почту',
+                fb_title: 'Запрос сформирован для отправки на Yuksalishhr@gmail.com',
+                btn_copy_summary: 'Скопировать текст',
+                ftr_desc: 'Строительный субподряд, кадровый аутсорсинг и IT-инфраструктура с защитой данных GDPR/RODO на территории Республики Польша.',
+                ftr_cnt: 'Контакты',
+                ftr_reg: 'Реквизиты',
+                mdl_team: 'Состав бригады:',
+                mdl_scope: 'Объём / Формат:',
+                btn_close: 'Закрыть',
+                mdl_cta: 'Запросить по объекту',
+                card_more: 'Подробнее →',
+                toast_copied: 'Скопировано: Yuksalishhr@gmail.com',
+                toast_sum_copied: 'Текст заявки скопирован в буфер обмена'
+            },
+            pl: {
+                brand_sub: 'Podwykonawstwo • Kadry • Systemy IT • Polska',
+                nav_services: 'Usługi',
+                nav_crews: 'Brygady',
+                nav_projects: 'Obiekty',
+                nav_career: 'Kariera',
+                nav_contact: 'Kontakt',
+                nav_cta: 'Wyceń zlecenie',
+                hero_badge: 'Warszawa • Polska / UE • Podwykonawstwo B2B, Kadry i IT',
+                hero_title: 'Podwykonawstwo budowlane, outsourcing kadr i operacje cyfrowe w Polsce',
+                hero_desc: 'YUKSALISH.UZ sp. z o.o. realizuje roboty ogólnobudowlane i wykończeniowe w ramach podwykonawstwa, zapewnia wykwalifikowane brygady pod nadzorem BHP oraz rozwija wewnętrzną infrastrukturę IT, systemy ewidencji i ochronę danych (RODO / GDPR).',
+                hero_btn_primary: 'Zamów brygadę / podwykonawcę',
+                hero_btn_projects: 'Nasze obiekty w Polsce',
+                hero_btn_hr: 'Praca / Rekrutacja kadr',
+                stat_1: 'specjalistów i brygad w kadrze',
+                stat_2: 'zrealizowanych inwestycji w Polsce',
+                stat_3: 'szkolenia BHP, ZUS i legalizacja',
+                stat_4: 'przejrzysta dokumentacja B2B',
+                hero_card_tag: 'Operacje na budowie i w biurze',
+                hero_card_title: 'Brygadziści, inżynierowie i koordynacja operacyjna',
+                srv_kicker: 'Filary działalności',
+                srv_title: 'Podwykonawstwo budowlane, outsourcing kadr i infrastruktura IT',
+                srv_sub: 'Kompleksowa obsługa generalnych wykonawców oraz klientów biznesowych w Polsce z jednego centrum koordynacji.',
+                srv_mail_note: 'Dział koordynacji i HR:',
+                srv_1_t: 'Podwykonawstwo budowlane i wykończeniowe',
+                srv_1_d: 'Realizacja robót żelbetowych, elewacyjnych (ETICS), murarskich oraz wykończeniowych w ramach podwykonawstwa z etapowym odbiorem prac i fakturą VAT.',
+                srv_1_b1: '• Żelbet, szalunki, zbrojenie oraz murarka (Silikat / Ytong)',
+                srv_1_b2: '• Elewacje, ocieplenia, zabudowa GK i układanie gresu',
+                srv_1_b3: '• Hale magazynowe, konstrukcje stalowe i płyty warstwowe',
+                srv_2_t: 'Outsourcing i rekrutacja personelu',
+                srv_2_d: 'Kompletowanie i szybkie delegowanie brygad budowlanych oraz specjalistów zgodnie z harmonogramem inwestycji wraz z pełną obsługą kadrową i administracyjną.',
+                srv_2_b1: '• Zgrane brygady z brygadzistą (PL / RU)',
+                srv_2_b2: '• Zgłoszenia ZUS, badania lekarskie, ŚOI oraz szkolenia BHP',
+                srv_2_b3: '• Rekrutacja i koordynacja: Yuksalishhr@gmail.com',
+                srv_3_t: 'Infrastruktura IT i systemy cyfrowe',
+                srv_3_d: 'Obsługa wewnętrznych procesów CRM/ERP i obiegu dokumentów dla budów i kadr, administracja siecią firmową, kopiami zapasowymi oraz ochrona danych osobowych (RODO / GDPR).',
+                srv_3_b1: '• Systemy ewidencji, kontrola dostępu i kopie zapasowe',
+                srv_3_b2: '• Zgodność z wymogami ochrony danych RODO (GDPR) w UE',
+                srv_3_b3: '• Wsparcie sieci firmowej i bezpieczeństwa informacji',
+                crw_kicker: 'Zaplecze kadrowe',
+                crw_title: 'Wyspecjalizowane brygady budowlane',
+                crw_sub: 'Każda brygada posiada doświadczonego brygadzistę, podstawowe elektronarzędzia oraz środki ochrony indywidualnej zgodne z polskimi przepisami BHP.',
+                crw_1_t: 'Zbrojarze i betoniarze',
+                crw_1_d: 'Wiązanie zbrojenia, montaż szalunków systemowych (Peri, Doka), betonowanie i pielęgnacja betonu na obiektach mieszkaniowych i przemysłowych.',
+                crw_2_t: 'Murarze i elewacjoniści',
+                crw_2_d: 'Murowanie ścian z silikatów i betonu komórkowego, montaż rusztowań elewacyjnych, docieplenia wełną mineralną oraz styropianem.',
+                crw_3_t: 'Wykończenia wnętrz i GK',
+                crw_3_d: 'Montaż ścianek działowych i sufitów podwieszanych GK, gładzie maszynowe i malowanie, układanie wielkoformatowego gresu.',
+                crw_4_t: 'Monterzy konstrukcji stalowych',
+                crw_4_d: 'Montaż konstrukcji hal magazynowych i produkcyjnych, obudowa z płyt warstwowych ściennych i dachowych oraz obróbki blacharskie.',
+                prj_kicker: 'Lokalizacje inwestycji',
+                prj_title: 'Nasze obiekty w Polsce',
+                prj_sub: 'Regionalne inwestycje mieszkaniowe, magazynowe i komercyjne. Kliknij kartę, aby sprawdzić zakres prac i liczebność brygady.',
+                flt_all: 'Wszystkie obiekty (8)',
+                flt_fac: 'Elewacje i żelbet',
+                flt_com: 'Komercja i wykończenia',
+                flt_log: 'Logistyka i hale',
+                car_kicker: 'Zespół i rozwój',
+                car_title: 'Kariera i rozwój w YUKSALISH.UZ sp. z o.o.',
+                car_desc: 'Zapraszamy zarówno doświadczonych fachowców budowlanych i brygadzistów, jak i młodszych specjalistów na stanowiska koordynatorów, asystentów HR, specjalistów BHP oraz młodszych administratorów IT ze wsparciem opiekunów zespołu.',
+                car_b1_t: 'Brygady budowlane',
+                car_b1_d: 'Murarze, zbrojarze, elewacjoniści, wykończeniowcy i monterzy.',
+                car_b2_t: 'HR i koordynacja',
+                car_b2_d: 'Specjaliści ds. rekrutacji, obiegu dokumentów i obsługi kontraktów.',
+                car_b3_t: 'IT i procesy cyfrowe',
+                car_b3_d: 'Młodsi specjaliści ds. wsparcia systemów, ewidencji danych i zgodności.',
+                car_box_tag: 'Dział Kadr / HR',
+                car_box_t: 'Wyślij CV lub zgłoszenie',
+                car_box_d: 'Podaj preferowane stanowisko, doświadczenie lub profil wdrożenia — skontaktujemy się w godzinach pracy biura.',
+                car_btn: 'Wypełnij zgłoszenie kandydata',
+                cnt_kicker: 'Kontakt i dane spółki',
+                cnt_title: 'Kontakt i formularz zapytania',
+                cnt_sub: 'Wyślij zapytanie o podwykonawstwo, outsourcing kadr, wsparcie IT lub rekrutację na adres Yuksalishhr@gmail.com.',
+                reg_addr: 'Adres:',
+                reg_dir: 'Zarząd:',
+                reg_tel: 'Telefon:',
+                reg_mail: 'E-mail kontaktowy:',
+                btn_copy: 'Kopiuj',
+                frm_title: 'Formularz zapytania',
+                frm_desc: 'Wybierz kategorię — formularz przygotuje wiadomość na adres Yuksalishhr@gmail.com oraz podsumowanie do skopiowania.',
+                lbl_type: 'Kategoria zapytania *',
+                opt_b2b: 'Podwykonawstwo budowlane / Brygada (B2B)',
+                opt_hr: 'Outsourcing personelu (Klient B2B)',
+                opt_it: 'Infrastruktura IT / Systemy cyfrowe',
+                opt_car: 'Kariera / Oferty pracy / Wdrożenie kandydata',
+                lbl_org: 'Imię i nazwisko / Firma *',
+                lbl_cnt: 'Telefon lub E-mail zwrotny *',
+                lbl_prd: 'Miasto lub termin',
+                lbl_msg: 'Szczegóły zapytania *',
+                btn_send: 'Przygotuj i wyślij',
+                btn_mailto: 'Otwórz pocztę',
+                fb_title: 'Zapytanie przygotowane do wysyłki na Yuksalishhr@gmail.com',
+                btn_copy_summary: 'Kopiuj treść',
+                ftr_desc: 'Podwykonawstwo budowlane, outsourcing kadr oraz infrastruktura IT z ochroną danych RODO/GDPR na terenie Rzeczypospolitej Polskiej.',
+                ftr_cnt: 'Kontakt',
+                ftr_reg: 'Dane rejestrowe',
+                mdl_team: 'Skład brygady:',
+                mdl_scope: 'Zakres / Format:',
+                btn_close: 'Zamknij',
+                mdl_cta: 'Zapytaj o obiekt',
+                card_more: 'Szczegóły →',
+                toast_copied: 'Skopiowano: Yuksalishhr@gmail.com',
+                toast_sum_copied: 'Treść zapytania skopiowana do schowka'
+            },
+            en: {
+                brand_sub: 'Construction Contracting • Staffing • IT Systems • Poland',
+                nav_services: 'Services',
+                nav_crews: 'Crews',
+                nav_projects: 'Sites',
+                nav_career: 'Careers',
+                nav_contact: 'Contact',
+                nav_cta: 'Request Quote',
+                hero_badge: 'Warsaw • Poland / EU • B2B Contracting, Staffing & IT',
+                hero_title: 'Construction Contracting, Workforce Outsourcing & Digital Operations in Poland',
+                hero_desc: 'YUKSALISH.UZ sp. z o.o. delivers structural and interior subcontracting works, supplies vetted site crews under BHP supervision, and maintains internal IT infrastructure, workflow systems, and GDPR/RODO data protection.',
+                hero_btn_primary: 'Request Crew / Subcontract',
+                hero_btn_projects: 'Sites in Poland',
+                hero_btn_hr: 'Jobs / Workforce Staffing',
+                stat_1: 'specialists & crews on roster',
+                stat_2: 'completed sites across Poland',
+                stat_3: 'BHP clearance, ZUS & compliance',
+                stat_4: 'transparent B2B documentation',
+                hero_card_tag: 'On-site & office operations',
+                hero_card_title: 'Foremen, engineers & operational coordination',
+                srv_kicker: 'Core business pillars',
+                srv_title: 'Construction Contracting, Workforce Outsourcing & IT Infrastructure',
+                srv_sub: 'End-to-end execution for general contractors and corporate clients across Poland from a single coordination hub.',
+                srv_mail_note: 'Coordination & HR desk:',
+                srv_1_t: 'Construction & Finishing Contracting',
+                srv_1_d: 'Reinforced concrete, ETICS facades, masonry, and interior fit-out works under subcontract agreements with milestone acceptance and VAT invoicing.',
+                srv_1_b1: '• Concrete, formwork, rebar & masonry (Silikat / Ytong)',
+                srv_1_b2: '• Facades, thermal insulation, drywall & porcelain tiling',
+                srv_1_b3: '• Warehouse halls, steel structures & sandwich panels',
+                srv_2_t: 'Workforce Outsourcing & Recruitment',
+                srv_2_d: 'Assembling and mobilizing trade crews and specialists aligned with client schedules, backed by full HR, legalization, and administrative support.',
+                srv_2_b1: '• Vetted crews with bilingual foremen (PL / RU)',
+                srv_2_b2: '• ZUS registration, medical checks, PPE & BHP inductions',
+                srv_2_b3: '• Staffing & coordination desk: Yuksalishhr@gmail.com',
+                srv_3_t: 'IT Infrastructure & Digital Systems',
+                srv_3_d: 'Internal CRM/ERP workflow support and digital document tracking for sites and HR, corporate network administration, backups, and GDPR/RODO data compliance.',
+                srv_3_b1: '• Tracking systems, access control & automated backups',
+                srv_3_b2: '• Compliance with EU GDPR (RODO) data protection rules',
+                srv_3_b3: '• Corporate network support & information security',
+                crw_kicker: 'Field workforce',
+                crw_title: 'Specialized Construction Crews',
+                crw_sub: 'Every crew is equipped with an experienced foreman, essential power tools, and personal protective equipment compliant with Polish BHP standards.',
+                crw_1_t: 'Concrete & Rebar Workers',
+                crw_1_d: 'Rebar cage tying, modular formwork installation (Peri, Doka), and concrete pouring and curing for residential and industrial frames.',
+                crw_2_t: 'Masons & Facade Specialists',
+                crw_2_d: 'Silicate and aerated concrete block masonry, facade scaffolding setup, mineral wool and EPS thermal insulation.',
+                crw_3_t: 'Interior Fit-Out & Drywall',
+                crw_3_d: 'Drywall partitions and suspended ceilings, machine plastering and painting, and large-format porcelain tile installation.',
+                crw_4_t: 'Steel Structure Assemblers',
+                crw_4_d: 'Warehouse and industrial hall steel frame assembly, wall and roof sandwich panel cladding, and perimeter flashing.',
+                prj_kicker: 'Project footprint',
+                prj_title: 'Our Sites in Poland',
+                prj_sub: 'Regional residential, warehouse, and commercial sites. Click any card to inspect work scope and crew size.',
+                flt_all: 'All Sites (8)',
+                flt_fac: 'Facades & Monolith',
+                flt_com: 'Commercial & Fit-Out',
+                flt_log: 'Logistics & Halls',
+                car_kicker: 'Team & talent',
+                car_title: 'Careers & Growth at YUKSALISH.UZ sp. z o.o.',
+                car_desc: 'We welcome both experienced construction tradespeople and foremen as well as junior specialists for coordinator, HR assistant, BHP safety, and junior IT system support roles with structured onboarding.',
+                car_b1_t: 'Construction Crews',
+                car_b1_d: 'Masons, rebar fixers, facade workers, finishers, and steel assemblers.',
+                car_b2_t: 'HR & Site Coordination',
+                car_b2_d: 'Recruitment specialists, document administrators, and project coordinators.',
+                car_b3_t: 'IT & Digital Operations',
+                car_b3_d: 'Junior system support, data administration, and compliance specialists.',
+                car_box_tag: 'Human Resources / HR',
+                car_box_t: 'Submit Your CV or Application',
+                car_box_d: 'Specify your target position, work experience, or onboarding track — our team will reply during business hours.',
+                car_btn: 'Complete Candidate Form',
+                cnt_kicker: 'Contact & company registry',
+                cnt_title: 'Contact & Inquiry Form',
+                cnt_sub: 'Send an inquiry regarding construction contracting, workforce outsourcing, IT systems, or careers to Yuksalishhr@gmail.com.',
+                reg_addr: 'Address:',
+                reg_dir: 'Management:',
+                reg_tel: 'Phone:',
+                reg_mail: 'Contact E-mail:',
+                btn_copy: 'Copy',
+                frm_title: 'Inquiry Form',
+                frm_desc: 'Choose an inquiry category — the form prepares an e-mail to Yuksalishhr@gmail.com and a copyable summary.',
+                lbl_type: 'Inquiry Category *',
+                opt_b2b: 'Construction Contracting / Crew (B2B)',
+                opt_hr: 'Workforce Outsourcing (B2B Client)',
+                opt_it: 'IT Infrastructure / Digital Systems',
+                opt_car: 'Careers / Jobs / Candidate Onboarding',
+                lbl_org: 'Name / Company *',
+                lbl_cnt: 'Reply Phone or E-mail *',
+                lbl_prd: 'City or Timeline',
+                lbl_msg: 'Inquiry Details *',
+                btn_send: 'Prepare & Send',
+                btn_mailto: 'Open E-mail',
+                fb_title: 'Inquiry prepared for Yuksalishhr@gmail.com',
+                btn_copy_summary: 'Copy Text',
+                ftr_desc: 'Construction subcontracting, workforce outsourcing, and IT infrastructure with GDPR/RODO compliance across the Republic of Poland.',
+                ftr_cnt: 'Contact',
+                ftr_reg: 'Registry Details',
+                mdl_team: 'Crew Composition:',
+                mdl_scope: 'Scope / Format:',
+                btn_close: 'Close',
+                mdl_cta: 'Inquire About Site',
+                card_more: 'Details →',
+                toast_copied: 'Copied: Yuksalishhr@gmail.com',
+                toast_sum_copied: 'Inquiry summary copied to clipboard'
+            }
+        };
+
+        let currentLang = 'ru';
+        let currentFilter = 'all';
+        let lastSummaryText = '';
+
+        // Отрисовка карточек объектов с асимметричным кадрированием (object-position)
+        function renderProjects() {
+            const grid = document.getElementById('projects-grid');
+            const list = currentFilter === 'all'
+                ? PROJECTS_DATA
+                : PROJECTS_DATA.filter(item => item.category === currentFilter);
+
+            grid.innerHTML = list.map(proj => `
+                <article onclick="openProjectModal(${proj.id})" class="group bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs hover:shadow-lg transition-all cursor-pointer flex flex-col">
+                    <div class="relative h-52 overflow-hidden bg-slate-200">
+                        <img
+                            src="${proj.image}"
+                            alt="${proj.title[currentLang]}"
+                            style="object-position: ${proj.pos};"
+                            class="w-full h-full object-cover site-photo"
+                            onerror="this.onerror=null;this.src='${INLINE_SVG_BUILD}';"
+                        >
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-industrial-950/85 text-amberbuild-400 text-[11px] font-bold">
+                            ${proj.badge[currentLang]}
+                        </span>
+                        <span class="absolute bottom-3 right-3 px-2 py-0.5 rounded bg-white/95 text-industrial-900 font-mono text-[11px] font-bold shadow-xs">
+                            ${proj.year}
+                        </span>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="text-xs font-bold text-amberbuild-600 uppercase tracking-wider mb-1">
+                                ${proj.loc[currentLang]}
+                            </div>
+                            <h3 class="text-base font-bold text-industrial-900 leading-snug mb-2 group-hover:text-amberbuild-600 transition-colors">
+                                ${proj.title[currentLang]}
+                            </h3>
+                            <p class="text-xs text-slate-600 line-clamp-2 leading-relaxed mb-4">
+                                ${proj.desc[currentLang]}
+                            </p>
+                        </div>
+                        <div class="pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
+                            <span class="font-semibold text-slate-700">${proj.team[currentLang]}</span>
+                            <span class="font-bold text-amberbuild-600">${I18N[currentLang].card_more}</span>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // Переключение языка интерфейса (RU / PL / EN)
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                if (btn.getAttribute('data-lang-btn') === lang) {
+                    btn.classList.add('bg-amberbuild-500', 'text-industrial-950');
+                    btn.classList.remove('text-slate-300');
+                } else {
+                    btn.classList.remove('bg-amberbuild-500', 'text-industrial-950');
+                    btn.classList.add('text-slate-300');
+                }
+            });
+
+            const dict = I18N[lang];
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.textContent = dict[key];
+            });
+
+            renderProjects();
+        }
+
+        // Фильтры галереи объектов
+        document.getElementById('project-filters').addEventListener('click', (e) => {
+            const btn = e.target.closest('.filter-btn');
+            if (!btn) return;
+            currentFilter = btn.getAttribute('data-filter');
+
+            document.querySelectorAll('.filter-btn').forEach(b => {
+                b.classList.remove('bg-industrial-900', 'text-white');
+                b.classList.add('bg-slate-100', 'text-slate-700');
+            });
+            btn.classList.remove('bg-slate-100', 'text-slate-700');
+            btn.classList.add('bg-industrial-900', 'text-white');
+
+            renderProjects();
+        });
+
+        // Модальное окно деталей объекта
+        function openProjectModal(id) {
+            const proj = PROJECTS_DATA.find(item => item.id === id);
+            if (!proj) return;
+
+            const modal = document.getElementById('project-modal');
+            const img = document.getElementById('modal-img');
+            img.src = proj.image;
+            img.alt = proj.title[currentLang];
+            img.style.objectPosition = proj.pos;
+            img.onerror = function() { this.onerror = null; this.src = INLINE_SVG_BUILD; };
+
+            document.getElementById('modal-badge').textContent = proj.badge[currentLang];
+            document.getElementById('modal-loc').textContent = proj.loc[currentLang];
+            document.getElementById('modal-year').textContent = proj.year;
+            document.getElementById('modal-title').textContent = proj.title[currentLang];
+            document.getElementById('modal-desc').textContent = proj.desc[currentLang];
+            document.getElementById('modal-team').textContent = proj.team[currentLang];
+            document.getElementById('modal-scope').textContent = proj.scope;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            const modal = document.getElementById('project-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('project-modal').addEventListener('click', (e) => {
+            if (e.target.id === 'project-modal') closeProjectModal();
+        });
+
+        // Выбор категории запроса в форме
+        function presetFormType(type) {
+            const select = document.getElementById('req-type');
+            if (select) select.value = type;
+        }
+
+        // Копирование текста через временный элемент
+        function copyTextFallback(text, toastMessage) {
+            try {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textarea);
+                showToast(toastMessage);
+            } catch (e) {
+                showToast(text);
+            }
+        }
+
+        function copyEmailAddress() {
+            copyTextFallback('Yuksalishhr@gmail.com', I18N[currentLang].toast_copied);
+        }
+
+        function copyLastSummary() {
+            if (lastSummaryText) {
+                copyTextFallback(lastSummaryText, I18N[currentLang].toast_sum_copied);
+            }
+        }
+
+        function showToast(text) {
+            const banner = document.getElementById('toast-banner');
+            document.getElementById('toast-text').textContent = text;
+            banner.classList.remove('hidden');
+            banner.classList.add('flex');
+            setTimeout(() => {
+                banner.classList.add('hidden');
+                banner.classList.remove('flex');
+            }, 3000);
+        }
+
+        // Мобильное меню
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        function toggleMobileMenu() {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !isHidden);
+            menuIconOpen.classList.toggle('hidden', isHidden);
+            menuIconClose.classList.toggle('hidden', !isHidden);
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) toggleMobileMenu();
+            });
+        });
+
+        // Обработка формы заявки с подготовкой письма на Yuksalishhr@gmail.com
+        document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const select = document.getElementById('req-type');
+            const categoryText = select.options[select.selectedIndex].text;
+            const org = document.getElementById('req-org').value.trim();
+            const contact = document.getElementById('req-contact').value.trim();
+            const period = document.getElementById('req-period').value.trim() || '-';
+            const msg = document.getElementById('req-msg').value.trim();
+
+            lastSummaryText = `To: Yuksalishhr@gmail.com\nCategory: ${categoryText}\nFrom / Organization: ${org}\nContact: ${contact}\nCity / Timeline: ${period}\n\nDetails:\n${msg}`;
+
+            const fb = document.getElementById('form-feedback');
+            const fbBody = document.getElementById('form-feedback-body');
+            fbBody.textContent = `${org} (${contact}) • ${categoryText} • ${period}`;
+            fb.classList.remove('hidden');
+
+            const subject = encodeURIComponent(`[YUKSALISH.UZ] ${categoryText} — ${org}`);
+            const body = encodeURIComponent(lastSummaryText);
+            window.location.href = `mailto:Yuksalishhr@gmail.com?subject=${subject}&body=${body}`;
+        });
+
+        // Первичная отрисовка галереи
+        renderProjects();
+    </script>
+</body>
+</html>
